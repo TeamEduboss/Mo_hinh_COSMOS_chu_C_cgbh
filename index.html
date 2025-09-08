@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quy Trình Bán Hàng Chuyên Nghiệp</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .hero-bg {
+            background-color: #1a202c;
+            background-image: radial-gradient(circle at 1px 1px, #374151 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] summary .arrow-down {
+            transform: rotate(180deg);
+        }
+        /* For the new interactive example section */
+        details summary .group-open\:rotate-180 {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 py-4">
+            <div class="relative md:flex md:flex-col md:items-center">
+                <!-- Title -->
+                <a href="#" class="block text-center text-xl md:text-2xl font-bold text-gray-800 md:mb-2">Chuyên gia bán hàng đột phá</a>
+
+                <!-- Mobile Menu Button: Absolutely positioned on mobile -->
+                <div class="absolute top-0 right-0 h-full flex items-center md:hidden">
+                    <button id="menu-btn" class="text-gray-600 focus:outline-none p-1">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex justify-center items-center space-x-8 text-sm">
+                    <a href="#overview" class="text-gray-600 hover:text-blue-600 transition duration-300">Tổng Quan</a>
+                    <a href="#planning" class="text-gray-600 hover:text-blue-600 transition duration-300">Lập Kế Hoạch</a>
+                    <a href="#customer-profile" class="text-gray-600 hover:text-blue-600 transition duration-300">Chân Dung Khách Hàng</a>
+                    <a href="#action" class="text-gray-600 hover:text-blue-600 transition duration-300">Hành Động</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-white shadow-lg border-t border-gray-200">
+            <a href="#overview" class="block text-center py-3 px-4 text-base hover:bg-gray-100 transition-colors">Tổng Quan</a>
+            <a href="#planning" class="block text-center py-3 px-4 text-base hover:bg-gray-100 transition-colors">Lập Kế Hoạch</a>
+            <a href="#customer-profile" class="block text-center py-3 px-4 text-base hover:bg-gray-100 transition-colors">Chân Dung Khách Hàng</a>
+            <a href="#action" class="block text-center py-3 px-4 text-base hover:bg-gray-100 transition-colors">Hành Động</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg text-white py-20 md:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <p class="text-lg md:text-xl text-blue-300 font-semibold mb-2 tracking-widest">Phần I</p>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4">Quá Trình Bán Hàng Là Một Hành Trình Cảm Xúc</h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-3xl mx-auto">Trở thành chuyên gia bán hàng mà khách hàng tin tưởng, không chỉ là một người bán hàng thông thường.</p>
+                <a href="#overview" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105">Khám Phá Quy Trình</a>
+            </div>
+        </section>
+
+        <!-- Section 1: Overview -->
+        <section id="overview" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">1. Tổng quan về Quy Trình Bán Hàng Thành Công</h2>
+                    <p class="text-gray-600 mt-4 max-w-3xl mx-auto">Để chinh phục "hành trình cảm xúc" và trở thành một chuyên gia, bạn cần một lộ trình rõ ràng. Dưới đây là tổng quan về quy trình 8 bước - một tư duy chiến lược giúp bạn đạt hiệu quả vượt trội.</p>
+                </div>
+                
+                <!-- 8 Core Steps Funnel -->
+                <div class="flex flex-col items-center gap-4 md:gap-6 mb-16">
+                    <!-- Row 1 -->
+                    <div class="flex flex-wrap justify-center gap-8 w-full max-w-5xl">
+                        <!-- Step 1 -->
+                        <div class="flex-1 min-w-[200px] max-w-[250px] text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="bg-blue-100 text-blue-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                            </div>
+                            <h3 class="font-semibold text-lg">Lập Kế Hoạch</h3>
+                        </div>
+                        <!-- Step 2 -->
+                        <div class="flex-1 min-w-[200px] max-w-[250px] text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="bg-green-100 text-green-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            </div>
+                            <h3 class="font-semibold text-lg">Phát Triển Nguồn</h3>
+                        </div>
+                        <!-- Step 3 -->
+                        <div class="flex-1 min-w-[200px] max-w-[250px] text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="bg-purple-100 text-purple-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                               <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                            </div>
+                            <h3 class="font-semibold text-lg">Xây Dựng Quan Hệ</h3>
+                        </div>
+                        <!-- Step 4 -->
+                         <div class="flex-1 min-w-[200px] max-w-[250px] text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="bg-yellow-100 text-yellow-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                            </div>
+                            <h3 class="font-semibold text-lg">Tạo Dựng Nhu Cầu</h3>
+                        </div>
+                    </div>
+
+                    <div class="text-blue-400">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 17l-4 4m0 0l-4-4m4 4V3"></path></svg>
+                    </div>
+                    
+                    <!-- Row 2 -->
+                    <div class="flex flex-wrap justify-center gap-8 w-full max-w-3xl">
+                         <!-- Step 5 -->
+                         <div class="flex-1 min-w-[200px] max-w-[250px] text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="bg-red-100 text-red-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                               <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
+                            </div>
+                            <h3 class="font-semibold text-lg">Cung Cấp Giải Pháp</h3>
+                        </div>
+                         <!-- Step 6 -->
+                         <div class="flex-1 min-w-[200px] max-w-[250px] text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="bg-indigo-100 text-indigo-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                            </div>
+                            <h3 class="font-semibold text-lg">Xử Lý Phản Đối</h3>
+                        </div>
+                        <!-- Step 7 -->
+                         <div class="flex-1 min-w-[200px] max-w-[250px] text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="bg-pink-100 text-pink-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 11V9a2 2 0 00-2-2m2 4v4a2 2 0 104 0v-1m-4-3H9m2 0h4m2 10H7a2 2 0 01-2-2V7a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            </div>
+                            <h3 class="font-semibold text-lg">Chốt Sale</h3>
+                        </div>
+                    </div>
+
+                    <div class="text-blue-400">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 17l-4 4m0 0l-4-4m4 4V3"></path></svg>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="flex justify-center w-full max-w-xs">
+                        <!-- Step 8 -->
+                         <div class="flex-1 min-w-[200px] max-w-[250px] text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300">
+                            <div class="bg-teal-100 text-teal-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                            </div>
+                            <h3 class="font-semibold text-lg">Theo Sát & Phát Triển</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Importance of the process -->
+                <div class="mt-16">
+                    <h3 class="text-2xl font-bold text-center mb-10">Tầm Quan Trọng Của Quy Trình</h3>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="bg-white p-6 rounded-lg border border-gray-200">
+                            <h4 class="font-bold text-xl mb-2 text-blue-600">Định Hướng & Tránh Thất Bại</h4>
+                            <p class="text-gray-600">Giúp định hướng hành động rõ ràng, tránh việc chỉ tập trung vào sản phẩm mà bỏ qua nhu cầu khách hàng.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-gray-200">
+                            <h4 class="font-bold text-xl mb-2 text-green-600">Xây Dựng Niềm Tin Bền Vững</h4>
+                            <p class="text-gray-600">Niềm tin càng lớn, giao dịch càng nhanh và chi phí càng thấp. Quy trình đặt ưu tiên vào việc xây dựng mối quan hệ.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-gray-200">
+                            <h4 class="font-bold text-xl mb-2 text-purple-600">Chuyển Đổi Tư Duy Bán Hàng</h4>
+                            <p class="text-gray-600">Chuyển từ "Hunter" (thợ săn) sang "Farmer" (nông dân), tập trung nuôi dưỡng mối quan hệ và cung cấp giá trị lâu dài.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-gray-200">
+                            <h4 class="font-bold text-xl mb-2 text-yellow-600">Cá Nhân Hóa Giải Pháp</h4>
+                            <p class="text-gray-600">Hiểu rõ nỗi đau và ưu tiên của khách hàng để biến sản phẩm thành giải pháp cá nhân hóa, giảm tỷ lệ từ chối.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Planning -->
+        <section id="planning" class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                 <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">2. Lập Kế Hoạch Bán Hàng - Bước Đi Đầu Tiên</h2>
+                    <p class="text-gray-600 mt-4 max-w-3xl mx-auto">Trong 8 bước của quy trình, Lập Kế Hoạch là nền tảng quyết định sự thành công. Để lập kế hoạch hiệu quả, chúng ta sẽ sử dụng Mô hình COSMOS độc quyền.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-xl p-8 md:p-12 max-w-4xl mx-auto">
+                    <h3 class="text-2xl font-bold text-center mb-2">Mô hình COSMOS (Mô hình bán hàng độc quyền của thầy luyện)</h3>
+                    <p class="text-center text-gray-600 mb-8">Mô hình COSMOS bao gồm: Customer, Objective, Solution, Materials, Objection, Scenarios</p>
+                    <div class="flex flex-col md:flex-row items-center">
+                        <div class="md:w-1/3 text-center md:text-left mb-6 md:mb-0">
+                           <div class="bg-blue-600 text-white rounded-full w-40 h-40 flex items-center justify-center mx-auto shadow-lg">
+                                <span class="text-6xl font-bold">C</span>
+                           </div>
+                        </div>
+                        <div class="md:w-2/3 md:pl-10">
+                            <h4 class="text-2xl font-bold mb-3">Customer (Khách hàng) - Nền tảng cốt lõi</h4>
+                            <p class="text-gray-600 leading-relaxed">Trong mô hình COSMOS, chữ C đầu tiên đại diện cho Khách hàng. Đây là yếu tố nền tảng cần được xác định chi tiết nhất. Việc xác định đúng chân dung khách hàng lý tưởng quyết định sự thành công của toàn bộ quy trình bán hàng.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Customer Profile -->
+        <section id="customer-profile" class="py-16 md:py-24 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">3. Chân Dung Khách Hàng Lý Tưởng (Chữ C trong COSMOS)</h2>
+                    <p class="text-gray-600 mt-4 max-w-3xl mx-auto">Để bắt đầu với mô hình COSMOS, chúng ta sẽ đi sâu vào yếu tố đầu tiên và quan trọng nhất: Khách hàng (Customer). Hãy cùng trả lời 6 câu hỏi vàng để xây dựng chân dung khách hàng lý tưởng.</p>
+                </div>
+                <div class="max-w-4xl mx-auto space-y-6">
+                    <!-- Question 1 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 transition-all duration-300 hover:shadow-xl">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">1. Ai là khách hàng của bạn?</h3>
+                        <p class="text-gray-600 mb-4">Đây là những thông tin cơ bản nhất về nhân khẩu học nhưng vô cùng cần thiết để hình dung rõ đối tượng. Việc hiểu rõ các yếu tố này giúp bạn có cái nhìn tổng quan về bối cảnh sống, khả năng tài chính và các đặc điểm xã hội của khách hàng.</p>
+                        <details class="bg-gray-50 rounded-md p-4 mt-4 group">
+                            <summary class="flex items-center cursor-pointer font-semibold text-blue-600 hover:text-blue-800 transition-colors">
+                                <span class="mr-2">Xem ví dụ chi tiết</span>
+                                <svg class="w-5 h-5 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </summary>
+                            <div class="mt-3 text-gray-600 space-y-2">
+                                <ul class="list-disc list-inside pl-4 space-y-1">
+                                    <li><strong>Tuổi tác:</strong> phụ nữ từ 25-40 tuổi, chủ doanh nghiệp trung niên.</li>
+                                    <li><strong>Nghề nghiệp:</strong> dân văn phòng, bà mẹ bỉm sữa, chủ spa.</li>
+                                    <li><strong>Thu nhập:</strong> thu nhập trung bình khá, thu nhập cao.</li>
+                                    <li><strong>Nơi ở/Địa điểm:</strong> thành thị, nông thôn, khu vực cụ thể.</li>
+                                    <li><strong>Tình trạng hôn nhân:</strong> độc thân, đã kết hôn, có con cái.</li>
+                                    <li><strong>Trình độ học vấn:</strong> ảnh hưởng đến cách tiếp nhận thông tin.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                    
+                    <!-- Question 2 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 transition-all duration-300 hover:shadow-xl">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">2. Nỗi đau, vấn đề, khó khăn, áp lực họ đang trải qua là gì?</h3>
+                        <p class="text-gray-600 mb-4">Đây là cốt lõi để thấu hiểu và chạm đến cảm xúc khách hàng. Nỗi đau có thể là <strong>hữu hình</strong> (da bị nám, tăng cân, doanh số giảm) hoặc <strong>vô hình</strong> (mất tự tin, không hạnh phúc, áp lực gia đình).</p>
+                        <details class="bg-gray-50 rounded-md p-4 mt-4 group">
+                            <summary class="flex items-center cursor-pointer font-semibold text-blue-600 hover:text-blue-800 transition-colors">
+                                <span class="mr-2">Xem ví dụ chi tiết</span>
+                                <svg class="w-5 h-5 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </summary>
+                           <div class="mt-3 text-gray-600 space-y-2">
+                               <p><strong>Ví dụ:</strong> Với người bị nám, nỗi đau không chỉ là "mặt có nám" mà còn là sự tự ti, mất niềm tin vào các phương pháp điều trị, lãng phí thời gian và tiền bạc.</p>
+                           </div>
+                        </details>
+                    </div>
+                    
+                    <!-- Question 3 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 transition-all duration-300 hover:shadow-xl">
+                         <h3 class="text-xl font-bold text-gray-800 mb-3">3. Mục tiêu, mong muốn, khát khao họ muốn đạt được là gì?</h3>
+                         <p class="text-gray-600 mb-4">Đây là những điều họ mơ ước, được thúc đẩy bởi 4 động lực chính của con người. Hiểu được những ưu tiên và mong muốn này giúp bạn cung cấp giải pháp cá nhân hóa và phù hợp nhất.</p>
+                        <details class="bg-gray-50 rounded-md p-4 mt-4 group">
+                             <summary class="flex items-center cursor-pointer font-semibold text-blue-600 hover:text-blue-800 transition-colors">
+                                <span class="mr-2">4 Động Lực Chính (Ví dụ)</span>
+                                <svg class="w-5 h-5 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </summary>
+                            <div class="mt-3 text-gray-600 space-y-2">
+                                <ol class="list-decimal list-inside pl-4 space-y-1">
+                                     <li><strong>Loại bỏ nỗi đau hiện tại:</strong> hết nám, giảm cân, tăng doanh số.</li>
+                                     <li><strong>Ngăn cản nỗi đau tương lai:</strong> không tái nám, doanh số ổn định.</li>
+                                     <li><strong>Đạt sung sướng hiện tại:</strong> tự tin giao tiếp, an tâm.</li>
+                                     <li><strong>Đạt sung sướng tương lai:</strong> tự chủ tài chính, hạnh phúc viên mãn.</li>
+                                 </ol>
+                            </div>
+                        </details>
+                    </div>
+                    
+                    <!-- Question 4 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 transition-all duration-300 hover:shadow-xl">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">4. Thói quen của họ là gì?</h3>
+                        <p class="text-gray-600 mb-4">Tìm hiểu thói quen hàng ngày, mua sắm, hành vi online/offline để tối ưu hóa chiến lược tiếp thị và bán hàng của bạn.</p>
+                        <details class="bg-gray-50 rounded-md p-4 mt-4 group">
+                             <summary class="flex items-center cursor-pointer font-semibold text-blue-600 hover:text-blue-800 transition-colors">
+                                <span class="mr-2">Cần xác định những gì? (Ví dụ)</span>
+                                <svg class="w-5 h-5 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </summary>
+                            <div class="mt-3 text-gray-600 space-y-2">
+                                <ul class="list-disc list-inside pl-4 space-y-1">
+                                    <li><strong>Kênh tiếp cận hiệu quả:</strong> Họ online ở đâu (Facebook, TikTok, Zalo)?</li>
+                                    <li><strong>Thời điểm tương tác tối ưu:</strong> Họ rảnh vào lúc nào?</li>
+                                    <li><strong>Ngôn ngữ giao tiếp:</strong> Phong cách nói chuyện của họ là gì?</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                    
+                    <!-- Question 5 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 transition-all duration-300 hover:shadow-xl">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">5. Hành vi mua hàng của họ là gì?</h3>
+                        <p class="text-gray-600 mb-4">Xác định cách họ ra quyết định mua sắm và tìm kiếm thông tin sẽ giúp bạn định hình chiến lược marketing và bán hàng phù hợp.</p>
+                        <details class="bg-gray-50 rounded-md p-4 mt-4 group">
+                            <summary class="flex items-center cursor-pointer font-semibold text-blue-600 hover:text-blue-800 transition-colors">
+                                <span class="mr-2">Họ thường làm gì? (Ví dụ)</span>
+                                <svg class="w-5 h-5 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </summary>
+                            <div class="mt-3 text-gray-600 space-y-2">
+                                <ul class="list-disc list-inside pl-4 space-y-1">
+                                    <li><strong>So sánh giá ở đâu?</strong> (Trang TMĐT, cửa hàng vật lý).</li>
+                                    <li><strong>Đọc review từ nguồn nào?</strong> (Mạng xã hội, bạn bè, chuyên gia).</li>
+                                    <li><strong>Tìm kiếm thông tin trên nền tảng nào?</strong> (Google, YouTube, Facebook).</li>
+                                    <li><strong>Yếu tố ảnh hưởng quyết định:</strong> Lời khuyên từ bạn bè, tự tìm hiểu kỹ lưỡng?</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Question 6 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 transition-all duration-300 hover:shadow-xl">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">6. Lý do họ mua là gì?</h3>
+                        <p class="text-gray-600 mb-4">Hiểu rõ điều gì thực sự thúc đẩy họ đưa ra quyết định mua sắm giúp bạn nhấn mạnh đúng điểm chạm để thúc đẩy hành vi mua hàng.</p>
+                         <details class="bg-gray-50 rounded-md p-4 mt-4 group">
+                            <summary class="flex items-center cursor-pointer font-semibold text-blue-600 hover:text-blue-800 transition-colors">
+                                <span class="mr-2">Các lý do chính (Ví dụ)</span>
+                                <svg class="w-5 h-5 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </summary>
+                             <div class="mt-3 text-gray-600 space-y-2">
+                                 <ul class="list-disc list-inside pl-4 space-y-1">
+                                    <li><strong>Giá cả:</strong> Vì có chương trình khuyến mãi, giảm giá đặc biệt.</li>
+                                    <li><strong>Thương hiệu:</strong> Tin tưởng vào uy tín, chất lượng.</li>
+                                    <li><strong>Sự tin tưởng vào người bán hàng:</strong> Họ mua vì tin tưởng cá nhân bạn.</li>
+                                    <li><strong>Tính năng/Lợi ích cụ thể:</strong> Sản phẩm mang lại một giải pháp độc đáo.</li>
+                                    <li><strong>Nhu cầu cấp bách:</strong> Vấn đề quá lớn cần được giải quyết ngay.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Action & Review -->
+        <section id="action" class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                 <div class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white rounded-lg shadow-2xl p-8 md:p-12 text-center">
+                    <h2 class="text-3xl font-bold mb-4">4. Hành Động Cụ Thể & Ôn Tập</h2>
+                    <p class="mb-6 max-w-3xl mx-auto">Hiểu rõ khách hàng là chìa khóa để bán hàng chuyên nghiệp. Hãy bắt đầu hành động ngay hôm nay để cá nhân hóa giải pháp và chạm đến cảm xúc của họ.</p>
+                    <div class="bg-white text-gray-800 rounded-lg p-6 max-w-2xl mx-auto text-left mb-8 shadow-inner">
+                        <h4 class="font-bold text-xl mb-3">Hành động của đội ngũ:</h4>
+                        <ol class="list-decimal list-inside space-y-2">
+                            <li>Lọc ra <strong>10 khách hàng lý tưởng nhất</strong>.</li>
+                            <li>Mô tả chi tiết chân dung của họ theo <strong>6 câu hỏi</strong> trên.</li>
+                            <li>Xác định <strong>3 hành động cụ thể</strong> để mang lại giá trị cao nhất cho họ.</li>
+                        </ol>
+                    </div>
+                    <div class="bg-indigo-800 rounded-lg p-6 max-w-2xl mx-auto">
+                        <h4 class="font-semibold text-lg mb-2">Cập Nhật Trải Nghiệm & Hoạt Động Ôn Tập</h4>
+                        <p class="text-indigo-200">Hãy sẵn sàng làm bài trắc nghiệm sẽ được gửi vào nhóm. Chụp lại màn hình để nhận trải nghiệm "Quân Át" đặc biệt từ thầy nhé!</p>
+                    </div>
+                 </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Chuyên gia bán hàng đột phá. All Rights Reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">Nâng tầm kỹ năng bán hàng của bạn.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
